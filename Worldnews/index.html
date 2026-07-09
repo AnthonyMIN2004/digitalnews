@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SIGNAL — the internet, filtered into one daily edition. World news, technology, communities, markets, gaming, anime, music, sports and the sky: every desk powered by a live measure of the world's attention.">
+  <title>SIGNAL — Today's Internet, One Edition</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7f4ec'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23b23217'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#front">Skip to the front page</a>
+
+  <!-- ================= The Wire (trending ticker) ================= -->
+  <div class="ticker" aria-label="Trending searches right now">
+    <span class="ticker-label">The Wire</span>
+    <div class="ticker-window">
+      <div class="ticker-track" id="ticker-track">
+        <span class="ticker-item">Listening for signals…</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Masthead ================= -->
+  <header class="masthead">
+    <div class="masthead-row">
+      <p class="masthead-meta masthead-meta--left" id="m-date">…</p>
+      <h1 class="masthead-title">SIGNAL</h1>
+      <div class="masthead-meta masthead-meta--right">
+        <p><span id="m-edition">…</span><br><span id="m-no">…</span></p>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch between day and night ink"></button>
+      </div>
+    </div>
+    <p class="masthead-tag">The internet, filtered &mdash; every story that mattered today, in one edition</p>
+  </header>
+
+  <!-- ================= Desk bar ================= -->
+  <nav class="deskbar" aria-label="Sections">
+    <div class="deskbar-inner" id="deskbar">
+      <a href="#front" class="chip is-active">Front</a>
+      <a href="#world" class="chip">World</a>
+      <a href="#attention" class="chip">Attention</a>
+      <a href="#tech" class="chip">Tech</a>
+      <a href="#communities" class="chip">Communities</a>
+      <a href="#markets" class="chip">Markets</a>
+      <a href="#gaming" class="chip">Gaming</a>
+      <a href="#anime" class="chip">Anime</a>
+      <a href="#screens" class="chip">Screens</a>
+      <a href="#music" class="chip">Music</a>
+      <a href="#sports" class="chip">Sports</a>
+      <a href="#sky" class="chip">Sky</a>
+    </div>
+    <div class="progress" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
+  </nav>
+
+  <main class="paper">
+
+    <!-- ============ 01 · Front page ============ -->
+    <section class="front" id="front" aria-label="Front page">
+      <div class="front-lead" id="front-lead">
+        <div class="skel skel--hero"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <aside class="front-brief">
+        <h2 class="brief-title">The Gist</h2>
+        <p class="brief-sub">Today&rsquo;s edition in one column &mdash; tap a line to jump to its desk.</p>
+        <ol class="brief-list" id="brief-list">
+          <li class="brief-wait">The desks are filing their stories&hellip;</li>
+        </ol>
+      </aside>
+    </section>
+
+    <!-- ============ 02 · World ============ -->
+    <section class="desk" id="world" aria-labelledby="world-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">02</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="world-h">World</h2>
+          <p class="desk-sub">What happened on Earth today</p>
+        </div>
+        <span class="desk-src">via BBC World Service</span>
+      </header>
+      <div class="desk-body" id="body-world"><div class="skel"><i></i><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 03 · Attention Index ============ -->
+    <section class="desk" id="attention" aria-labelledby="attention-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">03</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="attention-h">The Attention Index</h2>
+          <p class="desk-sub">The encyclopedia pages humanity actually read yesterday</p>
+        </div>
+        <span class="desk-src">via Wikipedia pageviews</span>
+      </header>
+      <div class="desk-body" id="body-attention"><div class="skel"><i></i><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 04 · Technology ============ -->
+    <section class="desk" id="tech" aria-labelledby="tech-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">04</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="tech-h">Technology</h2>
+          <p class="desk-sub">What the builders upvoted</p>
+        </div>
+        <span class="desk-src">via Hacker News</span>
+      </header>
+      <div class="desk-body" id="body-tech"><div class="skel"><i></i><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 05 · Communities ============ -->
+    <section class="desk" id="communities" aria-labelledby="communities-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">05</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="communities-h">Communities</h2>
+          <p class="desk-sub">What the open social web is sharing today</p>
+        </div>
+        <span class="desk-src">via Mastodon trending links</span>
+      </header>
+      <div class="desk-body" id="body-communities"><div class="skel"><i></i><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 06 · Markets ============ -->
+    <section class="desk" id="markets" aria-labelledby="markets-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">06</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="markets-h">Markets</h2>
+          <p class="desk-sub">Numbers that moved while you slept</p>
+        </div>
+        <span class="desk-src">via CoinGecko &amp; the European Central Bank</span>
+      </header>
+      <div class="desk-body" id="body-markets"><div class="skel"><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 07 · Gaming ============ -->
+    <section class="desk" id="gaming" aria-labelledby="gaming-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">07</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="gaming-h">Gaming</h2>
+          <p class="desk-sub">Releases, patches and the day&rsquo;s controversy</p>
+        </div>
+        <span class="desk-src">via Lemmy, c/games</span>
+      </header>
+      <div class="desk-body" id="body-gaming"><div class="skel"><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 08 · Anime ============ -->
+    <section class="desk" id="anime" aria-labelledby="anime-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">08</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="anime-h">Anime</h2>
+          <p class="desk-sub">What the season is watching</p>
+        </div>
+        <span class="desk-src">via MyAnimeList</span>
+      </header>
+      <div class="desk-body" id="body-anime"><div class="skel"><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 09 · Screens ============ -->
+    <section class="desk" id="screens" aria-labelledby="screens-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">09</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="screens-h">Screens</h2>
+          <p class="desk-sub">On the air tonight</p>
+        </div>
+        <span class="desk-src">via TVmaze</span>
+      </header>
+      <div class="desk-body" id="body-screens"><div class="skel"><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 10 · Music ============ -->
+    <section class="desk" id="music" aria-labelledby="music-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">10</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="music-h">Music</h2>
+          <p class="desk-sub">The most-played songs in America right now</p>
+        </div>
+        <span class="desk-src">via Apple Music charts</span>
+      </header>
+      <div class="desk-body" id="body-music"><div class="skel"><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 11 · Sports ============ -->
+    <section class="desk" id="sports" aria-labelledby="sports-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">11</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="sports-h">Sports</h2>
+          <p class="desk-sub">The scoreboard conversation</p>
+        </div>
+        <span class="desk-src">via BBC Sport</span>
+      </header>
+      <div class="desk-body" id="body-sports"><div class="skel"><i></i><i></i><i></i></div></div>
+    </section>
+
+    <!-- ============ 12 · Sky ============ -->
+    <section class="desk" id="sky" aria-labelledby="sky-h">
+      <header class="desk-head">
+        <span class="desk-no" aria-hidden="true">12</span>
+        <div class="desk-titles">
+          <h2 class="desk-title" id="sky-h">The Sky</h2>
+          <p class="desk-sub">The forecast, planet-wide</p>
+        </div>
+        <span class="desk-src">via Open-Meteo</span>
+      </header>
+      <div class="desk-body" id="body-sky"><div class="skel"><i></i><i></i></div></div>
+    </section>
+
+  </main>
+
+  <!-- ================= Colophon ================= -->
+  <footer class="colophon">
+    <p class="colophon-title">SIGNAL</p>
+    <p class="colophon-status" id="colophon-status">Composing today&rsquo;s edition&hellip;</p>
+    <p class="colophon-note">
+      One page. No account, no tracking, no infinite scroll, no recommendation engine.
+      Every desk is typeset automatically from a live, public measure of the world&rsquo;s attention &mdash;
+      journalism, encyclopedic curiosity, upvotes, charts, markets and weather &mdash;
+      and every headline links to its original source.
+      Read it in five minutes, then go live your day.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
