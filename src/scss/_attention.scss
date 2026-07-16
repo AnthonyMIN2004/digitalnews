@@ -1,0 +1,41 @@
+.attn { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; list-style: none; counter-reset: attn; }
+
+.attn li { border-top: 1px solid var(--rule); }
+.attn li:nth-child(-n+2) { border-top: 0; }
+
+.attn a {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  gap: 2px 12px;
+  align-items: baseline;
+  padding: 13px 0;
+  text-decoration: none;
+}
+
+.attn-rank {
+  grid-row: 1 / span 2;
+  font: 600 30px/1 var(--display);
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.attn-title { font: 600 16px/1.5 var(--text); transition: color 0.15s; }
+.attn a:hover .attn-title { color: var(--accent); }
+
+.attn-reads {
+  font: 700 13px/1 var(--text);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.attn-reads small { font-weight: 500; color: var(--ink-3); letter-spacing: 0.06em; }
+
+.attn-bar {
+  grid-column: 2 / 4;
+  height: 4px;
+  background: var(--bar);
+  border-radius: 2px;
+  overflow: hidden;
+  align-self: center;
+}
+.attn-bar i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }

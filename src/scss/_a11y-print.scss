@@ -1,0 +1,14 @@
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ticker-track { animation: none; }
+  .ticker-window { overflow-x: auto; }
+  .skel i { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  .ticker, .deskbar, .theme-toggle, .colophon-links { display: none; }
+  body { background: #fff; color: #000; }
+  .desk, .front { break-inside: avoid-page; }
+  a { text-decoration: none; }
+}

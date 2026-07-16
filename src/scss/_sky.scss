@@ -1,0 +1,23 @@
+.sky {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.sky-cell {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 14px 14px 12px;
+  text-align: center;
+}
+
+.sky-city { font: 600 12px/1 var(--text); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-bottom: 10px; }
+
+.sky-cell svg { width: 30px; height: 30px; margin: 0 auto 8px; color: var(--ink-2); }
+
+.sky-cond { font: 500 12px/1.4 var(--text); color: var(--ink-3); margin-bottom: 6px; }
+
+.sky-temp { font: 600 15px/1 var(--text); font-variant-numeric: tabular-nums; }
+.sky-temp .hi { color: var(--accent); }
+.sky-temp .lo { color: var(--ink-3); }

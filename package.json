@@ -1,0 +1,16 @@
+{
+  "name": "signal-newspaper",
+  "private": true,
+  "description": "SIGNAL デジタル新聞",
+  "scripts": {
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "sass src/scss/main.scss:style.css --style=expanded --no-source-map",
+    "build:js": "esbuild src/js/main.js --bundle --format=iife --outfile=app.js --banner:js=\"/* built from src/js (npm run build:js) */\"",
+    "watch:css": "sass --watch src/scss/main.scss:style.css --style=expanded --no-source-map",
+    "watch:js": "esbuild src/js/main.js --bundle --format=iife --outfile=app.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "sass": "^1.80.0"
+  }
+}

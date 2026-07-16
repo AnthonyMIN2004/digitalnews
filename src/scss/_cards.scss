@@ -1,0 +1,31 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px 16px;
+}
+
+.card { text-decoration: none; }
+
+.card img {
+  width: 100%;
+  aspect-ratio: 2 / 2.82;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  margin-bottom: 9px;
+  filter: saturate(0.92);
+  transition: filter 0.2s;
+}
+.card:hover img { filter: saturate(1.05); }
+
+.card-title {
+  font: 600 13.5px/1.5 var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color 0.15s;
+}
+.card:hover .card-title { color: var(--accent); }
+
+.card-meta { font: 500 12px/1.6 var(--text); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.card-meta b { color: var(--accent); font-weight: 700; }

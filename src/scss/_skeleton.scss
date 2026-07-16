@@ -1,0 +1,15 @@
+.skel { display: grid; gap: 14px; padding: 6px 0; }
+.skel i {
+  display: block;
+  height: 15px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--paper-2) 25%, var(--rule) 50%, var(--paper-2) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+.skel i:nth-child(2) { width: 82%; }
+.skel i:nth-child(3) { width: 64%; }
+.skel i:nth-child(4) { width: 90%; }
+.skel--hero i:first-child { height: 44px; }
+
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
