@@ -1,0 +1,33 @@
+@media (max-width: 960px) {
+  .front { grid-template-columns: 1fr; gap: 28px; }
+  .front-brief { border-left: 0; border-top: 3px solid var(--rule-strong); padding-left: 0; padding-top: 16px; }
+  .stories, .attn, .slate, .chart { grid-template-columns: 1fr; }
+  .stories .story:nth-child(2), .attn li:nth-child(2),
+  .slate li:nth-child(2), .chart li:nth-child(2) { border-top: 1px solid var(--rule); }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 15.5px; }
+  .masthead { padding-top: 18px; }
+  .masthead-row { grid-template-columns: 1fr; gap: 6px; padding-bottom: 12px; }
+  .masthead-meta--left { text-align: center; order: 2; padding-bottom: 0; }
+  .masthead-meta--right { justify-content: center; order: 3; }
+  .masthead-title { order: 1; }
+  .masthead-tag { padding: 8px 0 12px; }
+  .desk-head { flex-wrap: wrap; gap: 8px 12px; }
+  .desk-src { display: none; }
+  .desk, .front { padding: 26px 0 30px; }
+  .paper { padding: 0 16px 24px; }
+  .chip { padding: 13px 10px 11px; }
+  .story-thumb { width: 76px; height: 58px; }
+  .lead-figure img { aspect-ratio: 16 / 10; }
+  .cards { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 16px 12px; }
+  .tiles { grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); gap: 10px; }
+  .sky { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .theme-toggle { width: 44px; height: 44px; }
+}
+
+@media (min-width: 1600px) {
+  :root { --w: 1360px; }
+  body { font-size: 17px; }
+}

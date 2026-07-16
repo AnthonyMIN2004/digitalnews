@@ -1,0 +1,22 @@
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.tile {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 16px 18px 14px;
+}
+
+.tile-label { font: 600 11px/1 var(--text); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-3); margin-bottom: 10px; }
+
+.tile-value { font: 600 26px/1 var(--display); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; margin-bottom: 8px; }
+
+.tile-change { display: inline-flex; align-items: center; gap: 5px; font: 700 12.5px/1 var(--text); font-variant-numeric: tabular-nums; }
+.tile-change svg { width: 9px; height: 9px; }
+.tile-change.up { color: var(--up); }
+.tile-change.down { color: var(--down); }
+.tile-change.flat { color: var(--ink-3); }

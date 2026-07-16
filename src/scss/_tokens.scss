@@ -1,0 +1,32 @@
+:root {
+  --paper: #f7f4ec;
+  --paper-2: #efeadd;          /* recessed surfaces: ticker, tiles, chips  */
+  --ink: #191712;
+  --ink-2: #4d493f;            /* standfirsts, secondary text              */
+  --ink-3: #837d6d;            /* metadata, captions                       */
+  --rule: #d9d2bf;             /* hairlines                                */
+  --rule-strong: #191712;
+  --accent: #b23217;           /* signal red                               */
+  --accent-ink: #ffffff;
+  --up: #1c6b38;
+  --down: #a92e14;
+  --bar: #b2321726;            /* attention-bar track tint                 */
+  --display: "Fraunces", "Shippori Mincho B1", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --text: "Inter", "Noto Sans JP", "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  --w: 1240px;                 /* column measure of the whole paper        */
+}
+
+[data-theme="dark"] {
+  --paper: #171511;
+  --paper-2: #211e18;
+  --ink: #ece7da;
+  --ink-2: #b5af9e;
+  --ink-3: #8b8574;
+  --rule: #37332a;
+  --rule-strong: #ece7da;
+  --accent: #ff6a45;
+  --accent-ink: #1a0b06;
+  --up: #64bd85;
+  --down: #ff8a6b;
+  --bar: #ff6a4526;
+}

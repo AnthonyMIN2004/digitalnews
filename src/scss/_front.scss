@@ -1,0 +1,92 @@
+.paper {
+  max-width: var(--w);
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+/* ---------- Front page ---------- */
+
+.front {
+  display: grid;
+  grid-template-columns: minmax(0, 7.4fr) minmax(0, 3.6fr);
+  gap: 36px;
+  padding: 34px 0 40px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.front-lead a { text-decoration: none; display: block; }
+
+.lead-kicker {
+  font: 700 12px/1 var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.lead-title {
+  font: 700 clamp(26px, 4vw, 46px)/1.32 var(--display);
+  letter-spacing: 0.015em;
+  margin-bottom: 18px;
+  transition: color 0.15s;
+}
+
+.front-lead a:hover .lead-title { color: var(--accent); }
+
+.lead-stand {
+  font: 400 clamp(15px, 1.5vw, 17.5px)/1.9 var(--text);
+  color: var(--ink-2);
+  max-width: 42em;
+  margin-bottom: 14px;
+}
+
+.lead-meta { font: 500 12.5px/1 var(--text); color: var(--ink-3); letter-spacing: 0.06em; text-transform: uppercase; }
+
+.lead-figure {
+  margin-top: 24px;
+  border: 1px solid var(--rule);
+}
+.lead-figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* ---------- The Gist ---------- */
+
+.front-brief {
+  border-left: 1px solid var(--rule);
+  padding-left: 28px;
+}
+
+.brief-title {
+  font: 700 22px/1.1 var(--display);
+  border-bottom: 3px solid var(--rule-strong);
+  padding-bottom: 10px;
+}
+
+.brief-sub { font: 400 13px/1.5 var(--text); color: var(--ink-3); padding: 10px 0 6px; }
+
+.brief-list { list-style: none; }
+
+.brief-wait { font: 400 13.5px/1.7 var(--display); color: var(--ink-3); padding: 12px 0; }
+
+.brief-list li + li { border-top: 1px solid var(--rule); }
+
+.brief-list a {
+  display: block;
+  padding: 11px 0;
+  text-decoration: none;
+}
+
+.brief-desk {
+  display: block;
+  font: 700 10.5px/1 var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.brief-line {
+  font: 600 14px/1.6 var(--text);
+  transition: color 0.15s;
+}
+
+.brief-list a:hover .brief-line { color: var(--accent); }

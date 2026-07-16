@@ -1,0 +1,28 @@
+.colophon {
+  border-top: 3px solid var(--rule-strong);
+  max-width: var(--w);
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+  text-align: center;
+}
+
+.colophon-title { font: 900 26px/1 var(--display); letter-spacing: 0.02em; margin-bottom: 10px; }
+
+.colophon-status {
+  font: 600 11.5px/1.7 var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.colophon-note {
+  font: 400 14px/2.1 var(--display);
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+  max-width: 38em;
+  margin: 0 auto 18px;
+}
+
+.colophon-links a { font: 500 13px var(--text); color: var(--ink-3); text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 1px; }
+.colophon-links a:hover { color: var(--accent); border-color: var(--accent); }

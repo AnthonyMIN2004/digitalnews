@@ -3,18 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- SEO/meta description for the site -->
     <meta
       name="description"
       content="SIGNAL（シグナル）— インターネットのすべてを、一日一刷に。国内・国際ニュース、ネットの話題、テック、市場、ゲーム、アニメ、映画、音楽、スポーツ、天気。世界の“注目”を測る生データから毎日自動で組版する日本語のデジタル新聞。"
     />
     <title>SIGNAL｜今日のインターネットを、一刷で</title>
-    <!-- Inline SVG favicon (red dot on cream bg), avoids extra file request -->
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7f4ec'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23b23217'/%3E%3C/svg%3E"
     />
-    <!-- Preconnect + load Google Fonts (serif for headlines, sans for body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,12 +21,9 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Accessibility: skip nav link, jumps straight to main content for keyboard/screen-reader users -->
     <a class="skip" href="#front">本文へ移動</a>
 
-    <!-- =================  =================
-         Scrolling ticker of trending search terms.
-         JS (app.js) populates #ticker-track with items; placeholder text shown until data loads. -->
+    <!-- ================= 電光板 ================= -->
     <div class="ticker" aria-label="いま検索が急上昇している言葉">
       <span class="ticker-label">急上昇</span>
       <div class="ticker-window">
@@ -39,15 +33,13 @@
       </div>
     </div>
 
-    <!-- ================= 題字 =================
-         Masthead: title banner + date/edition info (filled by JS) + day/night theme toggle. -->
+    <!-- ================= 題字 ================= -->
     <header class="masthead">
       <div class="masthead-row">
         <p class="masthead-meta masthead-meta--left" id="m-date">…</p>
         <h1 class="masthead-title">SIGNAL</h1>
         <div class="masthead-meta masthead-meta--right">
           <p><span id="m-edition">…</span><br /><span id="m-no">…</span></p>
-          <!-- Toggles light/dark ("day/night edition") theme via JS -->
           <button
             class="theme-toggle"
             id="theme-toggle"
@@ -59,10 +51,7 @@
       <p class="masthead-tag">インターネットのすべてを、一日一刷に。</p>
     </header>
 
-    <!-- ================= 面ナビ =================
-         Section navigation bar (anchor links to each "desk"/section below).
-         .is-active class marks current section (likely toggled on scroll via JS).
-         Progress bar at bottom shows reading/scroll progress. -->
+    <!-- ================= 面ナビ ================= -->
     <nav class="deskbar" aria-label="紙面">
       <div class="deskbar-inner" id="deskbar">
         <a href="#front" class="chip is-active">一面</a>
@@ -84,12 +73,8 @@
       </div>
     </nav>
 
-    <!-- Every <section class="desk"> below follows the same pattern:
-         desk-no (section number) + title/subtitle + source credit + body container
-         that starts as a loading skeleton and gets replaced with real content by app.js. -->
     <main class="paper">
-      <!-- ============ 01 · 一面 (Front page) ============
-           Hero/lead story + sidebar summary list ("today's highlights") linking to each section. -->
+      <!-- ============ 01 · 一面 ============ -->
       <section class="front" id="front" aria-label="一面">
         <div class="front-lead" id="front-lead">
           <div class="skel skel--hero"><i></i><i></i><i></i><i></i></div>
@@ -105,7 +90,7 @@
         </aside>
       </section>
 
-      <!-- ============ 02 · 国内 (Domestic news) — source: NHK ============ -->
+      <!-- ============ 02 · 国内 ============ -->
       <section class="desk" id="domestic" aria-labelledby="domestic-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">02</span>
@@ -120,7 +105,7 @@
         </div>
       </section>
 
-      <!-- ============ 03 · 国際 (World news) — source: NHK ============ -->
+      <!-- ============ 03 · 国際 ============ -->
       <section class="desk" id="world" aria-labelledby="world-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">03</span>
@@ -135,7 +120,7 @@
         </div>
       </section>
 
-      <!-- ============ 04 · 注目度指数 (Attention index) — source: Wikipedia JA pageviews ============ -->
+      <!-- ============ 04 · 注目度指数 ============ -->
       <section class="desk" id="attention" aria-labelledby="attention-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">04</span>
@@ -150,7 +135,7 @@
         </div>
       </section>
 
-      <!-- ============ 05 · テクノロジー (Tech) — source: Hacker News (auto-translated) ============ -->
+      <!-- ============ 05 · テクノロジー ============ -->
       <section class="desk" id="tech" aria-labelledby="tech-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">05</span>
@@ -165,7 +150,7 @@
         </div>
       </section>
 
-      <!-- ============ 06 · ネットの話題 (Net buzz) — source: Hatena Bookmark ============ -->
+      <!-- ============ 06 · ネットの話題 ============ -->
       <section class="desk" id="net" aria-labelledby="net-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">06</span>
@@ -180,7 +165,7 @@
         </div>
       </section>
 
-      <!-- ============ 07 · 市場 (Markets) — source: CoinGecko / ECB ============ -->
+      <!-- ============ 07 · 市場 ============ -->
       <section class="desk" id="markets" aria-labelledby="markets-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">07</span>
@@ -195,7 +180,7 @@
         </div>
       </section>
 
-      <!-- ============ 08 · ゲーム (Gaming) — source: 4Gamer ============ -->
+      <!-- ============ 08 · ゲーム ============ -->
       <section class="desk" id="gaming" aria-labelledby="gaming-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">08</span>
@@ -210,7 +195,7 @@
         </div>
       </section>
 
-      <!-- ============ 09 · アニメ (Anime) — source: MyAnimeList ============ -->
+      <!-- ============ 09 · アニメ ============ -->
       <section class="desk" id="anime" aria-labelledby="anime-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">09</span>
@@ -225,7 +210,7 @@
         </div>
       </section>
 
-      <!-- ============ 10 · 映画 (Movies) — source: iTunes Japan chart ============ -->
+      <!-- ============ 10 · 映画 ============ -->
       <section class="desk" id="movies" aria-labelledby="movies-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">10</span>
@@ -240,7 +225,7 @@
         </div>
       </section>
 
-      <!-- ============ 11 · 音楽 (Music) — source: Apple Music JP play counts ============ -->
+      <!-- ============ 11 · 音楽 ============ -->
       <section class="desk" id="music" aria-labelledby="music-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">11</span>
@@ -255,7 +240,7 @@
         </div>
       </section>
 
-      <!-- ============ 12 · スポーツ (Sports) — source: NHK Sports ============ -->
+      <!-- ============ 12 · スポーツ ============ -->
       <section class="desk" id="sports" aria-labelledby="sports-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">12</span>
@@ -270,7 +255,7 @@
         </div>
       </section>
 
-      <!-- ============ 13 · 空もよう (Weather) — source: Open-Meteo ============ -->
+      <!-- ============ 13 · 空もよう ============ -->
       <section class="desk" id="sky" aria-labelledby="sky-h">
         <header class="desk-head">
           <span class="desk-no" aria-hidden="true">13</span>
@@ -286,31 +271,18 @@
       </section>
     </main>
 
-    <!-- ================= 奥付 (Colophon/footer) =================
-         Site description + build status ("組版中" = "being typeset", set by app.js when data loads)
-         + links to alternate versions of the site. -->
+    <!-- ================= 奥付 ================= -->
     <footer class="colophon">
       <p class="colophon-title">SIGNAL</p>
       <p class="colophon-status" id="colophon-status">本日の版を組版中……</p>
       <p class="colophon-note">
-        たった一枚のページ。アカウント不要、追跡なし、無限スクロールなし、おすすめアルゴリズムなし。
-        各面は、報道・百科事典の閲覧数・ブックマーク・チャート・市場・天気という
-        世界と日本の「注目」を測る公開の生データから、機械が毎日自動で組み上げます。
-        見出しはすべて配信元へ繋がっています。五分で読んで、今日を始めてください。
+        このウェブサイトは大学の授業の制作物として作られたものであり、ダミープロジェクトです。ニュースの内容は実際のものではありません。
       </p>
-      <p class="colophon-classic">
-        <a href="classic/index.html" target="_blank"
-          >旧版「話題新聞」を読む →</a
-        >
-      </p>
-      <p class="colophon-Worldnews">
-        <a href="Worldnews/index.html" target="_blank"
-          >世界のニュースを読む →</a
-        >
+      <p class="colophon-links">
+        <a href="https://example.com" target="_blank" rel="noopener noreferrer">EXAMPLE</a>
       </p>
     </footer>
 
-    <!-- Fetches data for each desk, fills #body-*, ticker, masthead, and toggles theme -->
     <script src="app.js"></script>
   </body>
 </html>
